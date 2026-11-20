@@ -6,6 +6,8 @@
 
 Challenge a smart computer opponent on adaptable game boards, form high-scoring words across premium bonus squares, and track your victory margins as you rise through exciting progression levels. Whether you are a casual word finder or a competitive crossword master, LetterBurst offers classic tabletop fun with smooth digital gameplay that works completely offline.
 
+<img width="512" height="512" alt="letterburst-google-play-icon-512" src="https://github.com/user-attachments/assets/a83af0ed-838d-4c4f-879a-fcc1d16c4088" />
+
 ### 🌟 KEY FEATURES
 
 #### 🧩 Dynamic & Compact Boards (3×3 up to 9×9)
@@ -36,15 +38,12 @@ Switch seamlessly or set your favorite variant right when you begin!
 #### ✈️ 100% Offline Core Gameplay
 Play on the subway, in airplane mode, or while relaxing without Wi-Fi. Every dictionary check and AI move is computed locally on your device in milliseconds.
 
----
+Download **LetterBurst** today and experience the purest, most rewarding word puzzle game on mobile!
+https://play.google.com/store/apps/details?id=com.letterburst.game
 
 ### 🏆 HOW TO PLAY
 1. **Draw & Arrange**: Grab letter tiles from your rack and place them horizontally or vertically on the board.
 2. **Cover Bonus Squares**: Maximize points with Double Letter, Triple Letter, Double Word, and Triple Word multipliers.
 3. **Empty Your Rack**: Clear all rack tiles in one move to score a huge **+50 point bonus**!
 4. **Win the Margin**: Win by over 50 points to collect extra victory margin bonuses (+10 to +40 points) and climb the leaderboards.
-
-Download **LetterBurst** today and experience the purest, most rewarding word puzzle game on mobile!
-
-https://play.google.com/store/apps/details?id=com.letterburst.game
 
