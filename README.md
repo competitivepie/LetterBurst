@@ -73,3 +73,7 @@ Play on the subway, in airplane mode, or anywhere without Wi-Fi. Every dictionar
 
 **[Download LetterBurst: Crossword Puzzle on Google Play](https://play.google.com/store/apps/details?id=com.letterburst.game)**
 
+---
+
+### More from CompetitivePie
+* 🧠 **[Aptitude and Reasoning Quiz](https://github.com/competitivepie/Aptitude)** — Focused quantitative aptitude & logical reasoning practice in English and Hindi on Google Play.
